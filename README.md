@@ -5,8 +5,8 @@ Backend for a wallet: NestJS + Prisma + GraphQL + Docker.
 ## Getting started
 
 ```bash
-docker compose up  		# start
-docker compose down     # stop
+docker compose up		# start
+docker compose down		# stop
 ```
 
 working without VPN
@@ -16,7 +16,7 @@ http://localhost:3917/graphql	#replica 1
 http://localhost:3918/graphql	#replica 2
 ```
 
-**------- Alice -------**
+### Alice
 
 request
 
@@ -246,7 +246,7 @@ respose for Alice
 }
 ```
 
-**------- Bob -------**
+### Bob
 
 request
 
@@ -364,7 +364,7 @@ respose for Bob
 }
 ```
 
-**------- Charlie -------**
+### Charlie
 
 request
 
@@ -571,7 +571,7 @@ respose for Charlie
 }
 ```
 
-**------- incoming -------**
+#### incoming
 
 ```bash
 mutation {
@@ -586,7 +586,7 @@ mutation {
 
 ```
 
-**------- outgoing -------**
+#### outgoing
 
 ```bash
 mutation {
@@ -600,7 +600,7 @@ mutation {
 }
 ```
 
-**------- move -------**
+#### move
 
 ```bash
 mutation {
